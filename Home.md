@@ -9,25 +9,25 @@ The user can also store information regarding any tasks they have upcoming. You 
 
 
 #### Home Page
-![Home Page](../appInUseImages/homepage.JPG))
+![Home Page](images/homepage.JPG)
 
 #### Add Module Page
-![Add Module Page](../appInUseImages/addModule.JPG)
+![Add Module Page](images/addModule.JPG)
 
 #### Display Modules Page
-![Display Module Page](../../appInUseImages/displayModules.JPG)
+![Display Module Page](images/displayModules.JPG)
 
 #### Edit Module Page
-![Edit Module Page](.../appInUseImages/editModule.JPG)
+![Edit Module Page](images/editModule.JPG)
 
 #### Add Task to To-Do Page
-![Add To-Do Page](../appInUseImages/addToDO.JPG)
+![Add To-Do Page](images/addToDO.JPG)
 
 #### Display To-Do Tasks Page
-![Display To-Do Page](../appInUseImages/displayToDo.JPG)
+![Display To-Do Page](images/displayToDo.JPG)
 
 #### Search through tasks
-![Search ToDo](../appInUseImages/searchToDo.JPG)
+![Search ToDo](images/searchToDo.JPG)
 
 #### Edit Task Page
-![Edit ToDo Page](../appInUseImages/editToDo.JPG)
+![Edit ToDo Page](images/editToDo.JPG)
