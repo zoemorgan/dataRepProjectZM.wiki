@@ -8,25 +8,25 @@ The user can also store information regarding any tasks they have upcoming. You 
 ## App in Use
 
 #### Home Page
-![Home Page](/appInUseImages/homepage.JPG)
+![Home Page](https://github.com/zoemorgan/dataRepProjectZM/tree/master/appInUseImages/homepage.JPG)
 
 #### Add Module Page
-![Add Module Page](/appInUseImages/addModule.JPG)
+![Add Module Page](https://github.com/zoemorgan/dataRepProjectZM/tree/master/appInUseImages/addModule.JPG)
 
 #### Display Modules Page
-![Display Module Page](/appInUseImages/displayModules.JPG)
+![Display Module Page](https://github.com/zoemorgan/dataRepProjectZM/tree/master/appInUseImages/displayModules.JPG)
 
 #### Edit Module Page
-![Edit Module Page](/appInUseImages/editModule.JPG)
+![Edit Module Page](https://github.com/zoemorgan/dataRepProjectZM/tree/master/appInUseImages/editModule.JPG)
 
 #### Add Task to To-Do Page
-![Add To-Do Page](/appInUseImages/addToDO.JPG)
+![Add To-Do Page](https://github.com/zoemorgan/dataRepProjectZM/tree/master/appInUseImages/addToDO.JPG)
 
 #### Display To-Do Tasks Page
-![Display To-Do Page](/appInUseImages/displayToDo.JPG)
+![Display To-Do Page](https://github.com/zoemorgan/dataRepProjectZM/tree/master/appInUseImages/displayToDo.JPG)
 
 #### Search through tasks
-![Search ToDo](/appInUseImages/searchToDo.JPG)
+![Search ToDo](https://github.com/zoemorgan/dataRepProjectZM/tree/master/appInUseImages/searchToDo.JPG)
 
 #### Edit Task Page
-![Edit ToDo Page](/appInUseImages/editToDo.JPG)
+![Edit ToDo Page](https://github.com/zoemorgan/dataRepProjectZM/tree/master/appInUseImages/editToDo.JPG)
